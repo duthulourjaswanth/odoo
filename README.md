@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [odoo/odoo](https://github.com/odoo/odoo) (version 20.0), kept as a reference for business software. Odoo is an open-source suite of web-based business apps: CRM, website builder, eCommerce, accounting and invoicing, inventory, project management, point of sale, HR, marketing and manufacturing. Each app works on its own, and together they form a full ERP. It's written in Python with a PostgreSQL database, and the 650+ apps live in `addons/`. To run it locally, follow Odoo's [setup guide](https://www.odoo.com/documentation/master/administration/install/install.html).
+
+---
+
 # Odoo
 
 [![Build Status](https://runbot.odoo.com/runbot/badge/flat/1/master.svg)](https://runbot.odoo.com/runbot)
